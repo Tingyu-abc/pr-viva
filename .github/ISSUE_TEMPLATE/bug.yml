@@ -1,0 +1,44 @@
+name: Bug report
+description: Report reproducible incorrect behavior in PR Viva.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a bug. Do not include secrets or private source code.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: v1 or a full commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: event
+    attributes:
+      label: Event
+      options:
+        - pull_request_target
+        - issue_comment
+        - pull_request
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include workflow YAML and sanitized event details.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      render: text

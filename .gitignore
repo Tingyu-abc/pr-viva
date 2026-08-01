@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+*.log
+.env
+.DS_Store
+
+# dist/ is intentionally committed: JavaScript actions run the bundled file.

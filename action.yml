@@ -1,0 +1,38 @@
+name: PR Viva
+description: Give every pull request a two-minute oral exam before maintainers spend time reviewing it.
+author: Tingyu-abc
+
+branding:
+  icon: message-circle
+  color: purple
+
+inputs:
+  github-token:
+    description: Token used to read pull requests, write comments, and create checks.
+    required: true
+  question-count:
+    description: Number of questions to ask, from 2 to 5.
+    required: false
+    default: "3"
+  min-answer-length:
+    description: Minimum non-whitespace characters required for each answer.
+    required: false
+    default: "80"
+  require-tests:
+    description: Ask for test evidence when source files change without tests.
+    required: false
+    default: "true"
+  model:
+    description: Optional GitHub Models ID, such as openai/gpt-4.1, for repo-aware question generation.
+    required: false
+    default: ""
+
+outputs:
+  verdict:
+    description: The ownership gate verdict (challenged, passed, needs-work, approved, or skipped).
+  questions:
+    description: Number of questions in the current challenge.
+
+runs:
+  using: node24
+  main: dist/index.js

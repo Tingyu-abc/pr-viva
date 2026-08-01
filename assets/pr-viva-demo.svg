@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">PR Viva pull request challenge</title>
+  <desc id="desc">A dark GitHub-style pull request comment with three focused questions and a passed ownership check.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#17112d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" rx="32" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="180" fill="#7c3aed" opacity=".12"/>
+  <circle cx="100" cy="650" r="220" fill="#db2777" opacity=".08"/>
+  <g filter="url(#shadow)">
+    <rect x="105" y="72" width="990" height="555" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <rect x="105" y="72" width="990" height="58" rx="16" fill="#161b22"/>
+    <rect x="105" y="114" width="990" height="16" fill="#161b22"/>
+    <circle cx="142" cy="101" r="8" fill="#f85149"/>
+    <circle cx="169" cy="101" r="8" fill="#d29922"/>
+    <circle cx="196" cy="101" r="8" fill="#3fb950"/>
+    <text x="231" y="108" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">pull / 184 · feat: rotate expired sessions safely</text>
+    <circle cx="158" cy="177" r="25" fill="url(#accent)"/>
+    <path d="M147 176h22M158 165v22" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <text x="200" y="174" fill="#f0f6fc" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">PR Viva · Ownership check</text>
+    <text x="200" y="201" fill="#8b949e" font-family="Inter, Arial, sans-serif" font-size="15">Every pull request should survive a two-minute oral exam.</text>
+    <rect x="140" y="225" width="920" height="52" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="162" y="256" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">4 files, +86/-21  ·  1 test changed  ·  issue #183  ·  head a49d72c</text>
+    <text x="140" y="320" fill="#f0f6fc" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Your viva</text>
+    <circle cx="154" cy="356" r="14" fill="#7c3aed"/>
+    <text x="150" y="362" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">1</text>
+    <text x="182" y="361" fill="#c9d1d9" font-family="Inter, Arial, sans-serif" font-size="16">What caller-visible behavior changes in </text>
+    <rect x="491" y="340" width="188" height="28" rx="6" fill="#1f2937"/>
+    <text x="502" y="360" fill="#f0abfc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">refreshSession</text>
+    <text x="684" y="361" fill="#c9d1d9" font-family="Inter, Arial, sans-serif" font-size="16">?</text>
+    <circle cx="154" cy="408" r="14" fill="#7c3aed"/>
+    <text x="150" y="414" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">2</text>
+    <text x="182" y="413" fill="#c9d1d9" font-family="Inter, Arial, sans-serif" font-size="16">Which assertion fails before this change and passes afterward?</text>
+    <circle cx="154" cy="460" r="14" fill="#7c3aed"/>
+    <text x="150" y="466" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">3</text>
+    <text x="182" y="465" fill="#c9d1d9" font-family="Inter, Arial, sans-serif" font-size="16">What production signal reveals the most likely failure mode?</text>
+    <rect x="140" y="505" width="920" height="75" rx="10" fill="#0d2a1b" stroke="#238636"/>
+    <circle cx="174" cy="542" r="17" fill="#238636"/>
+    <path d="M166 542l6 6 11-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="207" y="538" fill="#aff5b4" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Ownership demonstrated</text>
+    <text x="207" y="561" fill="#7ee787" font-family="Inter, Arial, sans-serif" font-size="14">3 substantive answers with concrete code, test, and operational evidence.</text>
+  </g>
+</svg>

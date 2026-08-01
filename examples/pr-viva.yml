@@ -1,0 +1,31 @@
+name: PR Viva
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+  checks: write
+  models: read
+
+jobs:
+  viva:
+    if: >-
+      github.event_name != 'issue_comment' ||
+      startsWith(github.event.comment.body, '/viva')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Tingyu-abc/pr-viva@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          question-count: 3
+          min-answer-length: 80
+          require-tests: true
+          # Optional: remove this line and the `models: read` permission
+          # to use deterministic questions only.
+          model: openai/gpt-4.1

@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a focused improvement to the ownership gate.
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Maintainer problem
+      description: What review burden or contributor friction does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Show the desired comment, check, input, or rule when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Tradeoffs and false positives
+      description: Explain who could be inconvenienced and how they can recover.
+    validations:
+      required: true

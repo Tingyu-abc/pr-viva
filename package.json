@@ -1,0 +1,47 @@
+{
+  "name": "pr-viva",
+  "version": "0.1.0",
+  "description": "A two-minute oral exam for every pull request.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npm run typecheck && ncc build src/index.ts -o dist --source-map --license licenses.txt",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "verify": "npm run format:check && npm run test && npm run build"
+  },
+  "keywords": [
+    "github-action",
+    "pull-request",
+    "code-review",
+    "open-source",
+    "ai-slop"
+  ],
+  "author": "Tingyu-abc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tingyu-abc/pr-viva.git"
+  },
+  "homepage": "https://github.com/Tingyu-abc/pr-viva#readme",
+  "bugs": {
+    "url": "https://github.com/Tingyu-abc/pr-viva/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@actions/core": "3.0.1",
+    "@actions/github": "9.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@vercel/ncc": "0.44.1",
+    "prettier": "^3.6.2",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  }
+}
